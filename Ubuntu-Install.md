@@ -4,7 +4,7 @@
 1. Select language (defaults to English)
 2. Select _Install Ubuntu_
 3. Select _Continue_
-4. Select _Erase disk_ and install Ubuntu
+4. Select _Erase disk and install Ubuntu_
 5. Select _Install Now_
 6. When it asks “Write the changes to disks?”, select _Continue_
 7. Leave it on “Los Angeles” timezone because that’s the same timezone as Seattle
