@@ -1,8 +1,10 @@
-# How to Install Ubuntu on a Virtual Machine
+# How to Set Up Ubuntu Virtual Machine
 
-**Ubuntu Installation**
-1. 
 1. [Download Ubuntu](http://releases.ubuntu.com/)
+1. 
+
+# How to Install Ubuntu
+
 1. Select language (defaults to English)
 ![okok](http://i.imgur.com/qZicAXB.png)
 1. Select _Install Ubuntu_
