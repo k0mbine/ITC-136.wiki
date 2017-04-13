@@ -1,7 +1,52 @@
 # How to Set Up Ubuntu Virtual Machine
 
 1. [Download Ubuntu](http://releases.ubuntu.com/)
-1. 
+1. Open up Hyper-V.
+1. Select _3183-13_
+1. Select _New..._
+
+![dood](https://github.com/k0mbine/ITC-136/blob/master/1.PNG?raw=true)
+
+5. Select _Next_
+
+![](https://github.com/k0mbine/ITC-136/blob/master/2.PNG?raw=true)
+
+6. In "Name:", type [your initials]-ubuntu-ITC136
+
+![](https://github.com/k0mbine/ITC-136/blob/master/3.PNG?raw=true)
+
+7. Leave it on _Generation 1_
+
+![](https://github.com/k0mbine/ITC-136/blob/master/4.PNG?raw=true)
+
+8. Select _Next_
+
+
+
+9. Enter 4096MB for the startup memory.
+10. Uncheck _Use Dynamic Memory_
+
+![](https://github.com/k0mbine/ITC-136/blob/master/5.PNG?raw=true)
+
+11. Select _Ext_ in the dropdown menu. 
+
+![](https://github.com/k0mbine/ITC-136/blob/master/6.PNG?raw=true)
+
+12. Assign 20GB of hardrive space
+13. Select _Next_
+
+![](https://github.com/k0mbine/ITC-136/blob/master/7.PNG?raw=true)
+
+14. Select _Install from bootable CD/DVD-ROM_
+15. Select _Image file_
+16. Navigate to where you downloaded Ubuntu (for me it was the desktop) and select the .iso file
+17. Select _Next_
+
+![](https://github.com/k0mbine/ITC-136/blob/master/8.PNG?raw=true)
+
+18. Select _Finish_
+
+![](https://github.com/k0mbine/ITC-136/blob/master/9.PNG?raw=true)
 
 # How to Install Ubuntu
 
