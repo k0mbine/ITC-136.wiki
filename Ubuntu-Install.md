@@ -1,4 +1,4 @@
-# How to Set Up Ubuntu Virtual Machine
+# How to Set Up an Ubuntu Virtual Machine
 
 1. [Download Ubuntu](http://releases.ubuntu.com/)
 1. Open up Hyper-V.
