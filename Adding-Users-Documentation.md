@@ -1,3 +1,4 @@
+**How to set up an ssh server and add users**
 1. Type sudo su into command line
 2. Hit enter
 3. Type cd /etc/ssh
@@ -19,5 +20,19 @@
 19. Hit enter
 20. Type systemctl restart sshd
 21. Hit enter
-22. Type clear
-23. Type ifconfig (eth0, shows Ethernet connection) my ip address is: 172.31.83.153>>man useradd>>adduser chef
+23. Type ifconfig (ip address is in the eth0 section, and should be displayed after "inet addr:") my ip address is: 172.31.83.183
+24. Type adduser followed by the name of your choice (ex. adduser jacob)
+25. Hit enter
+26. When prompted, enter a password
+27. Hit enter
+28. Enter user information or leave them blank (hit enter until you are prompted again)
+29. Type y to confirm the info you entered is correct
+30. Hit enter
+
+**How I login to an added user using putty**
+1. Open putty
+2. For "Host Name (or IP address)", enter the IP address you got from your group member
+3. Make sure "SSH" is ticked and click "Open"
+4. A console has opened, after "login as:" type the name of the user associated with the IP address you entered
+5. Hit enter
+6. Type the password the user gave you
